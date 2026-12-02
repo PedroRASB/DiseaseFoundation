@@ -45,7 +45,7 @@ Trained on **127K CT scans and radiology reports (42 million images)**, Disease 
   <img src="documents/radar.png" width="800" alt="Disease detection AUC across 94 diseases on TestVerse"/>
 </p>
 
-Disease Foundation surpasses leading medical foundation VLMs in the detection of 94 diseases across 10 organs. On external validation (TestVerse), Disease Foundation surpasses RADAR on 54/88 diseases (61%), Merlin on 78/94 (83%), and SPECTRE on 83/94 (88%). Disease Foundation achieves superior average disease detection AUC despite RADAR being trained on 11 times more data. These results highlight the effectiveness and data efficiency of report-supervised disease segmentation as an alternative to contrastive pretraining.
+Disease Foundation surpasses leading medical foundation VLMs in the detection of 94 diseases across 10 organs. On external validation, Disease Foundation surpasses RADAR on 54/88 diseases (61%), Merlin on 78/94 (83%), and SPECTRE on 83/94 (88%). Disease Foundation achieves superior average disease detection AUC despite RADAR being trained on 11 times more data. These results highlight the effectiveness and data efficiency of report-supervised disease segmentation as an alternative to contrastive pretraining.
 
 ## Paper
 
