@@ -40,7 +40,7 @@ Trained on **127K CT scans and radiology reports (42 million images)**, Disease 
 - **High-resolution, 3D features aligned with diseases and their attributes.**
 - **Detects** diseases, **segments** diseases, and supports **report generation**.
 
-### State-of-the-art disease detection across 94 diseases
+## State-of-the-art disease detection across 94 diseases
 
 <p align="center">
   <img src="documents/radar.png" width="800" alt="Disease detection AUC across 94 diseases on TestVerse"/>
