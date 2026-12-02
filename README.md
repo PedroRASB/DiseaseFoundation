@@ -35,7 +35,6 @@ Trained on **127K CT scans and radiology reports (42 million images)**, Disease 
 
 - **127,496 CT scans and radiology reports** used for pretraining.
 - Surpasses VLMs trained on **11× more data** in disease detection.
-- **+14 percentage points in disease detection AUC** over alternative VLMs trained on the same dataset.
 - **No disease segmentation masks required for pretraining.**
 - **High-resolution, 3D features aligned with diseases and their attributes.**
 - **Detects** diseases, **segments** diseases, and supports **report generation**.
