@@ -21,7 +21,7 @@
 </p>
 
 > [!IMPORTANT]
-> **Paper to be released soon!** The model weights are on [Hugging Face](https://huggingface.co/datasets/AbdomenAtlas/DiseaseFoundation).
+> **Paper to be released soon!** The model weights are on [Hugging Face](https://huggingface.co/AbdomenAtlas/DiseaseFoundation).
 
 ## Disease Foundation
 
@@ -67,7 +67,7 @@ segmentation as an alternative to contrastive pretraining.
 *Johns Hopkins University, Harvard Medical School, Massachusetts General Hospital, Jagiellonian University, University of California San Francisco, ELLIS Institute Finland, Northwestern University, Johns Hopkins Medicine* <br/>
 
 ![Paper](https://img.shields.io/badge/Paper-Coming_Soon-purple)
-[![Models](https://img.shields.io/badge/🤗_Models-Hugging_Face-yellow)](https://huggingface.co/datasets/AbdomenAtlas/DiseaseFoundation)
+[![Models](https://img.shields.io/badge/🤗_Models-Hugging_Face-yellow)](https://huggingface.co/AbdomenAtlas/DiseaseFoundation)
 
 ## Stay Tuned
 
@@ -87,7 +87,7 @@ pip install -r requirements.txt
 ```
 
 Download the model weights (`disease_foundation.pt`) and the prompt vectors (`prompt_bank.npz`) from
-[Hugging Face](https://huggingface.co/datasets/AbdomenAtlas/DiseaseFoundation):
+[Hugging Face](https://huggingface.co/AbdomenAtlas/DiseaseFoundation):
 
 ```bash
 pip install -U huggingface_hub   # provides the hf command
