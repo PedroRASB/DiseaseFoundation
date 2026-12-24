@@ -1,0 +1,14 @@
+# weights, vectors, data and outputs are never committed
+*.pt
+*.pth
+*.npz
+*.npy
+*.nii
+*.nii.gz
+*.csv
+*.tsv
+outputs/
+__pycache__/
+*.pyc
+work/
+weights/

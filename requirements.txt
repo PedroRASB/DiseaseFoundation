@@ -1,0 +1,7 @@
+# Python 3.10. torch is NOT listed here: install torch==2.1.0+cu121 first from the PyTorch index (see README.md, Installation).
+numpy==1.26.4
+scipy==1.15.2
+SimpleITK==2.2.1
+pandas==2.2.3
+PyYAML==6.0
+# infer.py --embed_model only: sentence-transformers
