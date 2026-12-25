@@ -62,19 +62,13 @@ segmentation as an alternative to contrastive pretraining.
 
 <b>Disease Foundation</b> <br/>
 
-[Pedro R. A. S. Bassi](https://scholar.google.com/citations?user=NftgL6gAAAAJ&hl=en), Szymon Płotka, [Wenxuan Li](https://scholar.google.com/citations?hl=en&user=tpNZM2YAAAAJ), Timing Yang, Fabian Ozga, Ignacy Kolton, Feng Wang, [Yang Yang](https://scholar.google.com/citations?hl=en&user=6XsJUBIAAAAJ), [Kang Wang](https://radiology.ucsf.edu/people/kang-wang), Arkadiusz Sitek, Jiancheng Yang, Ulas Bagci, [Alan L. Yuille](https://www.cs.jhu.edu/~ayuille/), [Zongwei Zhou](https://www.zongweiz.com/)* <br/>
+[Pedro R. A. S. Bassi](https://scholar.google.com/citations?user=NftgL6gAAAAJ&hl=en), Szymon Płotka, [Wenxuan Li](https://scholar.google.com/citations?hl=en&user=tpNZM2YAAAAJ), Fabian Ozga, Ignacy Kolton, Timing Yang, Feng Wang, Arkadiusz Sitek, Ulas Bagci, Jiancheng Yang, [Kang Wang](https://radiology.ucsf.edu/people/kang-wang), [Yang Yang](https://scholar.google.com/citations?hl=en&user=6XsJUBIAAAAJ), [Alan L. Yuille](https://www.cs.jhu.edu/~ayuille/), [Zongwei Zhou](https://www.zongweiz.com/)* <br/>
 
-*Johns Hopkins University, Harvard Medical School, Massachusetts General Hospital, Jagiellonian University, University of California San Francisco, ELLIS Institute Finland, Northwestern University, Johns Hopkins Medicine* <br/>
+*Johns Hopkins University, Harvard Medical School, Massachusetts General Hospital, Jagiellonian University, Northwestern University, ELLIS Institute Finland, University of California, San Francisco, Johns Hopkins Medicine* <br/>
 
-![Paper](https://img.shields.io/badge/Paper-Coming_Soon-purple)
+[![Paper](https://img.shields.io/badge/Paper-arXiv-purple)](https://arxiv.org/pdf/2612.41372)
 [![Models](https://img.shields.io/badge/🤗_Models-Hugging_Face-yellow)](https://huggingface.co/AbdomenAtlas/DiseaseFoundation)
 
-## Stay Tuned
-
-- [ ] Release paper
-- [x] Release pretrained model checkpoints
-
-Subscribe to our [BodyMaps mailing list](https://groups.google.com/u/2/g/bodymaps) to receive updates.
 
 ## Installation
 
@@ -259,7 +253,17 @@ The result averages diseases within each organ, then organs. It prints fractions
 
 ## Citation
 
-Coming soon.
+```
+@misc{bassi2026diseasefoundation,
+      title={Disease Foundation}, 
+      author={Pedro R. A. S. Bassi and Szymon Płotka and Wenxuan Li and Fabian Ozga and Ignacy Kolton and Timing Yang and Feng Wang and Arkadiusz Sitek and Ulas Bagci and Jiancheng Yang and Kang Wang and Yang Yang and Alan L. Yuille and Zongwei Zhou},
+      year={2026},
+      eprint={2612.41372},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2612.41372}, 
+}
+```
 
 ## License
 
