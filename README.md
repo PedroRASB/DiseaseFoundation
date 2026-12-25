@@ -8,6 +8,9 @@
     <img src="https://img.shields.io/twitter/follow/BodyMaps?style=social" alt="Follow on Twitter" />
 </a><br/>
 
+
+[![Models](https://img.shields.io/badge/🤗_Models-Hugging_Face-yellow)](https://huggingface.co/AbdomenAtlas/DiseaseFoundation)
+
 **Subscribe us: https://groups.google.com/u/2/g/bodymaps**
 
 </div>
